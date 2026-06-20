@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Environment Variables
+.env
+.env.local
+
+# Large Model Files / Large Assets
+*.gguf
+*.bin
+*.pt
+*.onnx
+
+# Execution Output Reports
+report.md
